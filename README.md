@@ -45,9 +45,12 @@ dev grade corresponds to the first 6-hour slice.
 - Four non-overlapping 6-hour slices of the dev day: **-0.399**, **-0.650**,
   **+3.552**, and **+5.822 SOL**. The two slices containing organic completers
   were strongly positive; the two without organic completers lost modestly.
-- `grade-local --stress 20`: median **+0.049 SOL**, p10 **-1.019 SOL**, p90
-  **+3.859 SOL**, with 8 of 20 rebuilt copies losing. This is a high-variance
-  graduation strategy, not a steady-yield bot.
+- `grade-local --stress 20`: 20 block surrogates of the dev window had median
+  **-0.43 SOL**, p10 **-0.96 SOL**, p90 **-0.06 SOL**, with **19 of 20** losing
+  money. The kit notes these rebuilt copies show dependence on the dev window's
+  own coins and are not a forecast of another window. Together with the slice
+  results, the honest read is a high-variance graduation strategy: it needs
+  organic completers in the traded window and otherwise tends to bleed modestly.
 
 ## Run it
 
